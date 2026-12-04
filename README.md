@@ -75,29 +75,33 @@ Las lecturas se representan mediante gráficas y tarjetas de estado. Cuando se i
 
 ## Capturas del sistema
 
+
+## Capturas del sistema
+
 ### Panel de monitoreo
 
 Interfaz principal que permite consultar las lecturas de los sensores y visualizar el estado de las alertas.
 
-![Panel de monitoreo](Imagenes/dashboard.jpeg)
+![Panel de monitoreo](Imagenes/Monitorizacion.jpeg)
 
 ### Gráficas y ubicación
 
 Visualización gráfica de las mediciones y ubicación del dispositivo mediante un mapa interactivo.
 
-![Gráficas y ubicación](Imagenes/mapa-monitoreo.jpeg)
+![Gráficas y ubicación](Imagenes/Monitorizacion%201.jpeg)
 
 ### Reporte de eventos
 
 Apartado que presenta un resumen de las alertas y las lecturas asociadas a los eventos detectados.
 
-![Reporte de eventos](Imagenes/reporte-eventos.jpeg)
+![Reporte de eventos](Imagenes/Reporte.jpeg)
 
 ### Vista pública
 
 Interfaz destinada a comunicar el estado de las alertas y mostrar recomendaciones según el evento detectado.
 
-![Vista pública](Imagenes/vista-publica.jpeg)
+![Vista pública](Imagenes/Vista%20publica.jpeg)
+
 
 
 ## Instalación y ejecución
