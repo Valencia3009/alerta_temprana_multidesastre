@@ -94,7 +94,7 @@ Visualización gráfica de las mediciones y ubicación del dispositivo mediante 
 
 Apartado que presenta un resumen de las alertas y las lecturas asociadas a los eventos detectados.
 
-![Reporte de eventos](Imagenes/Reporte.jpeg)
+![Reporte de eventos](Imagenes/Reporte%20.jpeg)
 
 ### Vista pública
 
