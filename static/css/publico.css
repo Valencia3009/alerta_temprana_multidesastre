@@ -1,0 +1,23 @@
+body {
+      background: #111;
+      color: #fff;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .alert-panel {
+      border-radius: 16px;
+      padding: 32px 24px;
+      text-align: center;
+    }
+    .alert-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .alert-message {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .alert-location {
+      font-size: 1rem;
+      opacity: 0.8;
+    }

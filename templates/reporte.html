@@ -1,0 +1,42 @@
+<html>
+    <head>
+      <meta charset="UTF-8">
+      <title>Reporte del Sistema de Alertas</title>
+      <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+    </head>
+    <body style="background:#202020;color:white;font-family:Arial;padding:20px">
+    <div class="container">
+      <h1 class="mb-3">Reporte del Sistema de Alertas</h1>
+
+      <div class="mb-3">
+        <a href="/" class="btn btn-outline-light btn-sm">Regresar al Dashboard</a>
+      </div>
+
+      <h3>Resumen General</h3>
+      <ul>
+        <li>Total alertas de Inundación: <b>{{ total_inund }}</b></li>
+        <li>Total alertas de Incendio: <b>{{ total_inc }}</b></li>
+        <li>Total alertas de Sismo: <b>{{ total_sis }}</b></li>
+        <li>Inicio registros: <b>{{ inicio_str }}</b></li>
+        <li>Último registro: <b>{{ fin_str }}</b></li>
+      </ul>
+
+      <h3>Eventos Detectados</h3>
+      <table class="table table-dark table-striped table-sm">
+        <thead>
+          <tr>
+            <th>Hora</th>
+            <th>Tipo</th>
+            <th>Distancia (cm)</th>
+            <th>Humo</th>
+            <th>Vibración (ax, ay, az)</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% if filas %}{{ filas | safe }}{% else %}<tr><td colspan="5">Aún no se han registrado alertas.</td></tr>{% endif %}
+        </tbody>
+      </table>
+    </div>
+    </body></html>
