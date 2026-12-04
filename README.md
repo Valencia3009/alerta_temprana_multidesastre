@@ -72,31 +72,33 @@ Las lecturas se representan mediante gráficas y tarjetas de estado. Cuando se i
     ├── .gitignore
     └── README.md
 
+
 ## Capturas del sistema
 
 ### Panel de monitoreo
 
 Interfaz principal que permite consultar las lecturas de los sensores y visualizar el estado de las alertas.
 
-![Panel de monitoreo](Imagenes/dashboard.png)
+![Panel de monitoreo](Imagenes/dashboard.jpeg)
 
 ### Gráficas y ubicación
 
 Visualización gráfica de las mediciones y ubicación del dispositivo mediante un mapa interactivo.
 
-![Gráficas y ubicación](Imagenes/mapa-monitoreo.png)
+![Gráficas y ubicación](Imagenes/mapa-monitoreo.jpeg)
 
 ### Reporte de eventos
 
 Apartado que presenta un resumen de las alertas y las lecturas asociadas a los eventos detectados.
 
-![Reporte de eventos](Imagenes/reporte-eventos.png)
+![Reporte de eventos](Imagenes/reporte-eventos.jpeg)
 
 ### Vista pública
 
 Interfaz destinada a comunicar el estado de las alertas y mostrar recomendaciones según el evento detectado.
 
-![Vista pública](Imagenes/vista-publica.png)
+![Vista pública](Imagenes/vista-publica.jpeg)
+
 
 ## Instalación y ejecución
 
